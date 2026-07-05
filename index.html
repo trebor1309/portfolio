@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ma première page html</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.ico" />
+    <style>
+      .bouton {
+        background-color: green;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+        display: inline;
+      }
+
+      #bouton-1 {
+        background-color: red;
+      }
+
+      #bouton-2 {
+        font-weight: bold;
+      }
+    </style>
+    <script>
+      alert("Bienvenue");
+    </script>
+  </head>
+  <body>
+    <header>
+      <h1>Comment coder</h1>
+      <nav>
+        <ul>
+          <li><a href="a.html"> La balise d'ancrage a</a></li>
+          <li><a href="div.html"> La balise div</a></li>
+          <li><a href="form.html"> La balise de formulaire</a></li>
+          <li><a href="headings.html"> La balise de titre</a></li>
+          <li><a href="img.html"> La balise d'image</a></li>
+          <li><a href="input.html"> La balise d'input</a></li>
+          <li><a href="listes.html"> Les balises ul, ol et li</a></li>
+          <li><a href="p.html"> La balise de paragraphe</a></li>
+          <li><a href="span.html"> La balise pour sélectionner du texte</a></li>
+          <li>
+            <a href="strong-em.html">
+              Les balises pour mettre en gras ou en italique</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Article de blog</h2>
+        <article>
+          <h3>Mon super article</h3>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsum in
+            dignissimos nisi iusto! Hic architecto exercitationem delectus
+            recusandae molestias non voluptates omnis, repellat, enim rerum,
+            aliquam nobis vel voluptas dignissimos.
+          </p>
+          <p><strong>Introduction résumée sa mère</strong></p>
+        </article>
+      </section>
+      <section>
+        <h2>Tableaux</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Prénom</th>
+              <th>Age</th>
+              <th>Moyenne</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Alice</td>
+              <td>24</td>
+              <td>19/20</td>
+            </tr>
+            <tr>
+              <td>Bob</td>
+              <td>25</td>
+              <td>12/20</td>
+            </tr>
+            <tr>
+              <td>Alan</td>
+              <td>26</td>
+              <td>16/20</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>3</td>
+              <td>Balec</td>
+              <td>Jmenfousaussi</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+      <section>
+        <h2>Input texte</h2>
+        <input type="text" />
+        <br />
+        <br />
+        <textarea
+          rows="5"
+          cols="50"
+          placeholder="Mon super Textarea"
+        ></textarea>
+      </section>
+      <section>
+        <h2>Autres</h2>
+        <code>print("Bonjour")</code>
+      </section>
+      <section>
+        <h2>Boutons</h2>
+        <div class="bouton" id="bouton-1">Bouton 1</div>
+        <div class="bouton" id="bouton-2">Bouton 2</div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <h5>Réseaux sociaux</h5>
+        <ol>
+          <li><a href="https://youtube.com">Youtube</a></li>
+          <li><a href="https://github.com">GitHub</a></li>
+          <li><a href="https://tiktok.com">TikTok</a></li>
+          <li><a href="https://linkedin.com">LinkedIn</a></li>
+        </ol>
+      </div>
+      <span>Commentcoder 2024</span>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
